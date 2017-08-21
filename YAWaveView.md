@@ -96,7 +96,7 @@ NSArray *sColors = @[(__bridge id)[UIColor colorWithRed:166/255.0 green:240/255.
 }
 ```
 
-完成上述步骤，折线图控件已经集成到我们的项目中了，当然YAWaveView还提供了一系列的对外属性变量，使我们可以高度自定义水波，如下：
+完成上述步骤，渐变水波已经集成到我们的项目中了，当然YAWaveView还提供了一系列的对外属性变量，使我们可以高度自定义水波，如下：
 
 ```
 @property (nonatomic, assign) CGFloat percent;           // 百分比      默认:0
